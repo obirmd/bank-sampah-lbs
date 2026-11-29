@@ -13,6 +13,17 @@
         "axios": "^0.25",
         "laravel-mix": "^6.0.6",
         "lodash": "^4.17.19",
-        "postcss": "^8.1.14"
+        "postcss": "^8.1.14",
+        "webpack": "^5.76.3",
+        "webpack-cli": "^4.10.0"
+    },
+    "dependencies": {
+        "@fortawesome/fontawesome-free": "^6.7.2",
+        "@popperjs/core": "^2.11.8",
+        "bootstrap": "^5.3.9",
+        "chart.js": "^2.9.4",
+        "jquery": "^3.6.0",
+        "jquery.easing": "^1.4.1",
+        "startbootstrap-sb-admin-2": "^4.1.4"
     }
 }

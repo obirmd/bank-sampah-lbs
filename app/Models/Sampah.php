@@ -11,5 +11,7 @@ class Sampah extends Model
 
     protected $guarded = [];
 
+    protected $table = 'sampahs';
+
     protected $dates = ['created_at'];
 }
